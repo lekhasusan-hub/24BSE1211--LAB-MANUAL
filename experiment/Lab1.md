@@ -21,6 +21,7 @@ Introduce Python as an effective programming tool for computational mathematics,
 Write and execute foundational Python programs demonstrating: (1) Hello World, (2) Basic Arithmetic Operations ($a=5, b=3$), (3) Variables and Data Types ($x=10, y=3.14, z=\text{"Python"}$), (4) List creation and manipulation (`fruits = ["apple", "banana", "cherry"]`), (5) `for` and `while` loops, (6) `if-elif-else` conditional statements, (7) Function definition and calling, (8) File reading and writing (`example.txt`), and (9) Exception handling for division by zero ($10/0$).
 
 <img width="1038" height="190" alt="image" src="https://github.com/user-attachments/assets/225facfa-7bfc-4886-b760-1936cfe3338d" />
+<img width="562" height="261" alt="image" src="https://github.com/user-attachments/assets/95a71ec3-6864-4a50-9c28-378021d7acbb" />
 
 
 ### Result and Discussion
