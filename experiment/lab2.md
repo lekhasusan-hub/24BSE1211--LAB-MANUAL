@@ -23,6 +23,7 @@ Introduce the scientific Python libraries `NumPy`, `SymPy`, and `Matplotlib` as 
 3. **Matplotlib:** Plot line and scatter data $x = [1, 2, 3, 4, 5], y = [2, 3, 5, 7, 11]$, categorical bar charts, and normal distribution histograms.
 
 <img width="989" height="566" alt="image" src="https://github.com/user-attachments/assets/ff5be5c1-d362-4e5c-a62f-b8ea9a32a0c0" />
+<img width="710" height="302" alt="image" src="https://github.com/user-attachments/assets/ce9e432e-5b69-428e-a8b3-d79d186c79f5" />
 
 ### Result and Discussion
 Practiced vectorized array creation, slicing, and broadcasting in `NumPy`, exact symbolic differentiation, integration, limits, and series expansions in `SymPy`, and scientific plotting in `Matplotlib`.
