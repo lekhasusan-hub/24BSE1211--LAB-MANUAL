@@ -24,6 +24,7 @@ Introduce the scientific Python libraries `NumPy`, `SymPy`, and `Matplotlib` as 
 
 <img width="989" height="566" alt="image" src="https://github.com/user-attachments/assets/ff5be5c1-d362-4e5c-a62f-b8ea9a32a0c0" />
 <img width="710" height="302" alt="image" src="https://github.com/user-attachments/assets/ce9e432e-5b69-428e-a8b3-d79d186c79f5" />
+<img width="927" height="472" alt="image" src="https://github.com/user-attachments/assets/db675a51-bbcf-4396-8685-f31f16105caa" />
 
 ### Result and Discussion
 Practiced vectorized array creation, slicing, and broadcasting in `NumPy`, exact symbolic differentiation, integration, limits, and series expansions in `SymPy`, and scientific plotting in `Matplotlib`.
