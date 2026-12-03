@@ -28,3 +28,4 @@ Introduce the scientific Python libraries `NumPy`, `SymPy`, and `Matplotlib` as 
 
 ### Result and Discussion
 Practiced vectorized array creation, slicing, and broadcasting in `NumPy`, exact symbolic differentiation, integration, limits, and series expansions in `SymPy`, and scientific plotting in `Matplotlib`.
+Link to Colab file[Colab Link](https://colab.research.google.com/drive/1sNg6We7qdpLPkvOdyR25Tpd9iv5rG7k7?usp=sharing)
