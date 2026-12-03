@@ -25,6 +25,7 @@ Compute the gradient of a scalar field and visualize.
 Find the gradient of the scalar field $f = x^2 + y^2 + z^2$ and plot the gradient field in the $z = 0$ plane over $[-10, 10] \times [-10, 10]$.
 
 <img width="607" height="567" alt="image" src="https://github.com/user-attachments/assets/06b0504c-f044-45d6-98ec-49d92e0b5b62" />
+<img width="630" height="209" alt="image" src="https://github.com/user-attachments/assets/f02d550c-8990-4203-92d1-6fd5082b028b" />
 
 
 ### Result and Discussion
