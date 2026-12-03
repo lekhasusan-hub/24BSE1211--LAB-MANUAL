@@ -23,3 +23,31 @@ Compute the gradient of a scalar field and visualize.
 
 ### Case
 Find the gradient of the scalar field $f = x^2 + y^2 + z^2$ and plot the gradient field in the $z = 0$ plane over $[-10, 10] \times [-10, 10]$.
+
+<img width="607" height="567" alt="image" src="https://github.com/user-attachments/assets/06b0504c-f044-45d6-98ec-49d92e0b5b62" />
+
+
+### Result and Discussion
+Evaluated the gradient of the scalar field $f = x^2 + y^2 + z^2$ using `SymPy` as $(2x, 2y, 2z)$. Identified it as a vector field, verified it numerically via central finite differences, and plotted the vector field using `NumPy` and `Matplotlib` libraries.
+
+### Application Problems
+
+#### Application Problem 1: Temperature Distribution in a Metal Plate
+**Problem Statement:**
+Consider a thin metal plate with uniform thickness. The temperature distribution across the plate is described by a scalar field $T(x,y)$, where $T$ is the temperature at the point $(x, y)$ on the plate. The temperature distribution is given by the function:
+$$T(x,y) = 100e^{-\frac{x^2+y^2}{2}}$$
+where the temperature is measured in degrees Celsius and the coordinates $x$ and $y$ are measured in meters.
+
+* **(i)** Determine the temperature gradient $\nabla T(x,y)$, which describes the rate and direction of the most rapid temperature increase at any point $(x, y)$ on the plate.
+* **(ii)** Compute and visualize the temperature distribution $T(x,y)$ over a specified region of the plate.
+* **(iii)** Compute and visualize the temperature gradient $\nabla T(x,y)$ over the same region of the plate.
+
+#### Application Problem 2: Electric Potential Distribution in a Region
+**Problem Statement:**
+Consider a two-dimensional region with a static electric field. The electric potential $V(x,y)$ in this region is given by a scalar field that describes the potential at any point $(x,y)$. The electric potential distribution is given by the function:
+$$V(x,y) = V_0 e^{-\frac{x^2+y^2}{2a^2}}$$
+where $V_0$ is the maximum potential at the origin $(0,0)$, and $a$ is a characteristic length scale.
+
+* **(i)** Determine the electric field $\mathbf{E}$, which is the negative gradient of the electric potential $-\nabla V$, at any point $(x,y)$ in the region.
+* **(ii)** Compute and visualize the electric potential distribution $V(x,y)$ over a specified region.
+* **(iii)** Compute and visualize the electric field $\mathbf{E}(x,y)$ over the same region.
